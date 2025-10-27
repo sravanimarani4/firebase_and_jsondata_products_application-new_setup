@@ -1,0 +1,119 @@
+.Registration-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 20px;
+}
+
+.Registration-box {
+  background: white;
+  padding: 50px 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.Registration-box .nav-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 40px;
+  background: #f8f9fa;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.Registration-box .nav-link {
+  text-decoration: none;
+  color: #6c757d;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+.Registration-box .nav-link:hover {
+  color: #495057;
+  background: transparent;
+}
+
+.Registration-box .nav-link.active {
+  color: #fff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.Registration-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Registration-box form label {
+  font-weight: 600;
+  color: #2d3748;
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.Registration-box .form-control {
+  padding: 14px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  width: 100%;
+  background: #f8f9fa;
+}
+
+.Registration-box .form-control:focus {
+  border-color: #667eea;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.Registration-box .form-control.is-invalid {
+  border-color: #e74c3c;
+}
+
+.Registration-box .invalid-feedback {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.Registration-box .btn-primary,
+.Registration-box button.btn-primary {
+  margin-top: 10px;
+  padding: 14px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  color: white !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  width: 100%;
+}
+
+.Registration-box .btn-primary:hover,
+.Registration-box button.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5) !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+@media (max-width: 480px) {
+  .Registration-box,
+  .login-box {
+    padding: 30px 25px;
+  }
+}
